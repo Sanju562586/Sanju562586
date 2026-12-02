@@ -290,6 +290,13 @@ Scalable VLM training for Document QA — visual + language understanding, memor
 
 ---
 
+<a href="https://gitscore.live/Sanju562586">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/Sanju562586?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/Sanju562586?style=card" alt="GitScore for Sanju562586" />
+  </picture>
+</a>
+
 ## ❯ Achievements
 
 <br/>
